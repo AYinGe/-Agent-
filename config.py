@@ -1,0 +1,6 @@
+OPENAI_API_KEY = "your_api_key"
+MODEL_NAME = "gpt-4o"
+SONARQUBE_URL = "https://your-sonarqube-instance"
+SONARQUBE_TOKEN = "your_token"
+GITHUB_TOKEN = "your_github_token"
+REPO_PATH = "./target_repo"

@@ -1,0 +1,8 @@
+openai
+networkx
+pquests
+pydantic
+gitpython
+requests
+fastapi
+uvicorn
